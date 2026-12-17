@@ -1,0 +1,6 @@
+numpy==2.3.5
+pandas==2.3.3
+scipy==1.17.0
+scikit-learn==1.8.0
+tifffile==2025.10.16
+matplotlib==3.10.8
